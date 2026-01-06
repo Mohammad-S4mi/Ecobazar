@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+
+@theme{
+    --color-gren-gray-scale-900: #002603;
+	--color-gren-gray-scale-800: #173b1a;
+	--color-gren-gray-scale-700: #2b572e;
+	--color-gren-gray-scale-600: #406b42;
+	--color-gren-gray-scale-500: #618062;
+	--color-gren-gray-scale-400: #7a997c;
+	--color-gren-gray-scale-300: #96b297;
+	--color-gren-gray-scale-200: #b4ccb4;
+	--color-gren-gray-scale-100: #dae5da;
+	--color-gren-gray-scale-50: #edf2ee;
+	--color-gray-scale-gray-900: #1a1a1a;
+	--color-gray-scale-gray-800: #333;
+	--color-gray-scale-gray-700: #4d4d4d;
+	--color-gray-scale-gray-600: #666;
+	--color-gray-scale-gray-500: #808080;
+	--color-gray-scale-gray-400: #999;
+	--color-gray-scale-gray-300: #b3b3b3;
+	--color-gray-scale-gray-200: #ccc;
+	--color-gray-scale-gray-100: #e5e5e5;
+	--color-gray-scale-gray-50: #f2f2f2;
+	--color-gray-scale-white: #fff;
+	--color-branding-success-bright: #84d187;
+	--color-branding-success: #00b207;
+	--color-branding-success-dark: #2c742f;
+	--color-branding-warning: #ff8a00;
+	--color-branding-error: #ea4b48;
+	--color-bg-stock:rgba(32, 181, 38, 0.2);
+}
+
+.container{
+	@apply max-w-[1320px] mx-auto;
+}
+
+.btn{
+	@apply font-semibold text-base text-white leading-[120%] rounded-[53px] lg:py-[16px] lg:px-[40px] bg-branding-success py-[10px] px-[20px] flex items-center justify-center gap-[10px] hover:bg-branding-success-dark transition-colors duration-300 ease-in-out max-w-[150px] lg:max-w-[190px] mb-4 lg:mb-10;
+}
+.nextArr{
+   @apply right-5 absolute top-[248px] lg:top-[158px] justify-center items-center z-10 cursor-pointer text-sm bg-white rounded-full border border-neutral-200 p-2
+
+}
+.prevArr{
+	@apply left-5 absolute justify-center items-center top-[248px] lg:top-[158px] z-10 cursor-pointer text-sm bg-white rounded-full border border-neutral-200 p-2
+}
+
+
+.nextArrCategory{
+   @apply right-[0px] absolute top-[100px] justify-center items-center z-10 cursor-pointer text-sm bg-white rounded-full border border-neutral-200 p-2
+
+}
+.prevArrCategory{
+	@apply left-[0px]   absolute justify-center items-center top-[100px] z-10 cursor-pointer text-sm bg-white rounded-full border border-neutral-200 p-2
+}
+.pictureGrid1{
+	@apply bg-[url(/Images/PrictureGrid1.png)] bg-cover bg-center h-[300px] lg:h-[400px] rounded-lg;
+}
+.pictureGrid2{
+	@apply bg-[url(/Images/PictureGrid2.png)] bg-cover bg-center h-[300px] lg:h-[400px] rounded-lg;
+}
+

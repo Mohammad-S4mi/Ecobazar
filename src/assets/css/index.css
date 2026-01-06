@@ -1,0 +1,75 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&display=swap');
+
+:root {
+	--gren-gray-scale-900: #002603;
+	--gren-gray-scale-800: #173b1a;
+	--gren-gray-scale-700: #2b572e;
+	--gren-gray-scale-600: #406b42;
+	--gren-gray-scale-500: #618062;
+	--gren-gray-scale-400: #7a997c;
+	--gren-gray-scale-300: #96b297;
+	--gren-gray-scale-200: #b4ccb4;
+	--gren-gray-scale-100: #dae5da;
+	--gren-gray-scale-50: #edf2ee;
+	--gray-scale-gray--900: #1a1a1a;
+	--gray-scale-gray--800: #333;
+	--gray-scale-gray--700: #4d4d4d;
+	--gray-scale-gray--600: #666;
+	--gray-scale-gray--500: #808080;
+	--gray-scale-gray--400: #999;
+	--gray-scale-gray--300: #b3b3b3;
+	--gray-scale-gray--200: #ccc;
+	--gray-scale-gray--100: #e6e6e6;
+	--gray-scale-gray--50: #f2f2f2;
+	--gray-scale-white: #fff;
+	--branding-success-bright: #84d187;
+	--branding-success: #00b207;
+	--branding-success-dark: #2c742f;
+	--branding-warning: #ff8a00;
+	--branding-error: #ea4b48;
+}
+
+body{
+    font-family: 'Poppins', sans-serif;
+}
+
+.bgBanner{
+    background-image: url('/Images/BG-1.png');
+}
+
+.swiper-button-next{
+    width: 45px;
+    height: 45px;
+    background-color: white;
+    border-radius: full;
+    border: 1px solid #E5E7EB;
+
+}
+.swiper-button-prev{
+    width: 45px;
+    height: 45px;
+    background-color: white;
+    border-radius: full;
+    border: 1px solid #E5E7EB;
+}
+
+.swiper-pagination-bullet {
+    width: 10px;
+    height: 10px;
+    background-color: var(--gren-gray-scale-200) !important;
+    opacity: 1 !important;
+}
+.swiper-pagination-bullet-active {
+    background-color: var(--branding-success) !important ; /* Green-600 */
+    width: 10px;
+    height: 10px;
+}
+.counterCard{
+	background: rgba(255, 255, 255, 0.07);
+}
+.swiper-slide-thumb-active img{
+	opacity: 1;
+	outline: 3px solid var(--branding-success);
+	transition: all 0.3s ease-in-out;
+}
